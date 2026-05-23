@@ -1,0 +1,15 @@
+timestamp,run_tag,metric,value,repo,level
+2026-04-24T18:22:02.777831,baseline,index_latency,13.70900583267212,Current Project,
+2026-04-24T18:22:07.239326,baseline,question_latency,0.9610748291015625,Current Project,junior
+2026-04-24T18:22:08.093187,baseline,question_latency,0.2524995803833008,Current Project,mid
+2026-04-24T18:22:09.125851,baseline,question_latency,0.36543703079223633,Current Project,senior
+2026-04-24T18:23:04.615664,baseline,index_latency,55.489749908447266,Starlette (Small),
+2026-04-24T18:23:05.721107,baseline,question_latency,0.8796508312225342,Starlette (Small),junior
+2026-04-24T18:23:05.721123,baseline,relevance_score,9,Starlette (Small),junior
+2026-04-24T18:23:05.721128,baseline,depth_score,8,Starlette (Small),junior
+2026-04-24T18:23:06.465401,baseline,question_latency,0.5233099460601807,Starlette (Small),mid
+2026-04-24T18:23:06.465419,baseline,relevance_score,8,Starlette (Small),mid
+2026-04-24T18:23:06.465424,baseline,depth_score,6,Starlette (Small),mid
+2026-04-24T18:23:07.460471,baseline,question_latency,0.7343659400939941,Starlette (Small),senior
+2026-04-24T18:23:07.460486,baseline,relevance_score,9,Starlette (Small),senior
+2026-04-24T18:23:07.460490,baseline,depth_score,8,Starlette (Small),senior

@@ -1,0 +1,278 @@
+[
+  {
+    "timestamp": "2026-04-24T18:22:02.777831",
+    "run_tag": "baseline",
+    "metric": "index_latency",
+    "value": 13.70900583267212,
+    "metadata": {
+      "repo": "Current Project"
+    }
+  },
+  {
+    "timestamp": "2026-04-24T18:22:07.239326",
+    "run_tag": "baseline",
+    "metric": "question_latency",
+    "value": 0.9610748291015625,
+    "metadata": {
+      "repo": "Current Project",
+      "level": "junior"
+    }
+  },
+  {
+    "timestamp": "2026-04-24T18:22:08.093187",
+    "run_tag": "baseline",
+    "metric": "question_latency",
+    "value": 0.2524995803833008,
+    "metadata": {
+      "repo": "Current Project",
+      "level": "mid"
+    }
+  },
+  {
+    "timestamp": "2026-04-24T18:22:09.125851",
+    "run_tag": "baseline",
+    "metric": "question_latency",
+    "value": 0.36543703079223633,
+    "metadata": {
+      "repo": "Current Project",
+      "level": "senior"
+    }
+  },
+  {
+    "timestamp": "2026-04-24T18:23:04.615664",
+    "run_tag": "baseline",
+    "metric": "index_latency",
+    "value": 55.489749908447266,
+    "metadata": {
+      "repo": "Starlette (Small)"
+    }
+  },
+  {
+    "timestamp": "2026-04-24T18:23:05.721107",
+    "run_tag": "baseline",
+    "metric": "question_latency",
+    "value": 0.8796508312225342,
+    "metadata": {
+      "repo": "Starlette (Small)",
+      "level": "junior"
+    }
+  },
+  {
+    "timestamp": "2026-04-24T18:23:05.721123",
+    "run_tag": "baseline",
+    "metric": "relevance_score",
+    "value": 9,
+    "metadata": {
+      "repo": "Starlette (Small)",
+      "level": "junior"
+    }
+  },
+  {
+    "timestamp": "2026-04-24T18:23:05.721128",
+    "run_tag": "baseline",
+    "metric": "depth_score",
+    "value": 8,
+    "metadata": {
+      "repo": "Starlette (Small)",
+      "level": "junior"
+    }
+  },
+  {
+    "timestamp": "2026-04-24T18:23:06.465401",
+    "run_tag": "baseline",
+    "metric": "question_latency",
+    "value": 0.5233099460601807,
+    "metadata": {
+      "repo": "Starlette (Small)",
+      "level": "mid"
+    }
+  },
+  {
+    "timestamp": "2026-04-24T18:23:06.465419",
+    "run_tag": "baseline",
+    "metric": "relevance_score",
+    "value": 8,
+    "metadata": {
+      "repo": "Starlette (Small)",
+      "level": "mid"
+    }
+  },
+  {
+    "timestamp": "2026-04-24T18:23:06.465424",
+    "run_tag": "baseline",
+    "metric": "depth_score",
+    "value": 6,
+    "metadata": {
+      "repo": "Starlette (Small)",
+      "level": "mid"
+    }
+  },
+  {
+    "timestamp": "2026-04-24T18:23:07.460471",
+    "run_tag": "baseline",
+    "metric": "question_latency",
+    "value": 0.7343659400939941,
+    "metadata": {
+      "repo": "Starlette (Small)",
+      "level": "senior"
+    }
+  },
+  {
+    "timestamp": "2026-04-24T18:23:07.460486",
+    "run_tag": "baseline",
+    "metric": "relevance_score",
+    "value": 9,
+    "metadata": {
+      "repo": "Starlette (Small)",
+      "level": "senior"
+    }
+  },
+  {
+    "timestamp": "2026-04-24T18:23:07.460490",
+    "run_tag": "baseline",
+    "metric": "depth_score",
+    "value": 8,
+    "metadata": {
+      "repo": "Starlette (Small)",
+      "level": "senior"
+    }
+  },
+  {
+    "timestamp": "2026-04-24T18:23:13.531351",
+    "run_tag": "optimized",
+    "metric": "index_latency",
+    "value": 10.954923834560315,
+    "metadata": {
+      "repo": "Current Project"
+    }
+  },
+  {
+    "timestamp": "2026-04-24T18:23:13.531392",
+    "run_tag": "optimized",
+    "metric": "question_latency",
+    "value": 0.6165596745631079,
+    "metadata": {
+      "repo": "Current Project",
+      "level": "junior"
+    }
+  },
+  {
+    "timestamp": "2026-04-24T18:23:13.531398",
+    "run_tag": "optimized",
+    "metric": "question_latency",
+    "value": 0.1626908358374315,
+    "metadata": {
+      "repo": "Current Project",
+      "level": "mid"
+    }
+  },
+  {
+    "timestamp": "2026-04-24T18:23:13.531400",
+    "run_tag": "optimized",
+    "metric": "question_latency",
+    "value": 0.2341743346802036,
+    "metadata": {
+      "repo": "Current Project",
+      "level": "senior"
+    }
+  },
+  {
+    "timestamp": "2026-04-24T18:23:13.531402",
+    "run_tag": "optimized",
+    "metric": "index_latency",
+    "value": 43.209190892479924,
+    "metadata": {
+      "repo": "Starlette (Small)"
+    }
+  },
+  {
+    "timestamp": "2026-04-24T18:23:13.531403",
+    "run_tag": "optimized",
+    "metric": "question_latency",
+    "value": 0.6312127774236505,
+    "metadata": {
+      "repo": "Starlette (Small)",
+      "level": "junior"
+    }
+  },
+  {
+    "timestamp": "2026-04-24T18:23:13.531404",
+    "run_tag": "optimized",
+    "metric": "relevance_score",
+    "value": 10,
+    "metadata": {
+      "repo": "Starlette (Small)",
+      "level": "junior"
+    }
+  },
+  {
+    "timestamp": "2026-04-24T18:23:13.531407",
+    "run_tag": "optimized",
+    "metric": "depth_score",
+    "value": 9.503237546893795,
+    "metadata": {
+      "repo": "Starlette (Small)",
+      "level": "junior"
+    }
+  },
+  {
+    "timestamp": "2026-04-24T18:23:13.531409",
+    "run_tag": "optimized",
+    "metric": "question_latency",
+    "value": 0.4151011892704114,
+    "metadata": {
+      "repo": "Starlette (Small)",
+      "level": "mid"
+    }
+  },
+  {
+    "timestamp": "2026-04-24T18:23:13.531411",
+    "run_tag": "optimized",
+    "metric": "relevance_score",
+    "value": 9.584034089662888,
+    "metadata": {
+      "repo": "Starlette (Small)",
+      "level": "mid"
+    }
+  },
+  {
+    "timestamp": "2026-04-24T18:23:13.531412",
+    "run_tag": "optimized",
+    "metric": "depth_score",
+    "value": 6.630083034830536,
+    "metadata": {
+      "repo": "Starlette (Small)",
+      "level": "mid"
+    }
+  },
+  {
+    "timestamp": "2026-04-24T18:23:13.531414",
+    "run_tag": "optimized",
+    "metric": "question_latency",
+    "value": 0.581303158524005,
+    "metadata": {
+      "repo": "Starlette (Small)",
+      "level": "senior"
+    }
+  },
+  {
+    "timestamp": "2026-04-24T18:23:13.531415",
+    "run_tag": "optimized",
+    "metric": "relevance_score",
+    "value": 10,
+    "metadata": {
+      "repo": "Starlette (Small)",
+      "level": "senior"
+    }
+  },
+  {
+    "timestamp": "2026-04-24T18:23:13.531417",
+    "run_tag": "optimized",
+    "metric": "depth_score",
+    "value": 9.218149038496014,
+    "metadata": {
+      "repo": "Starlette (Small)",
+      "level": "senior"
+    }
+  }
+]
